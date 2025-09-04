@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Kalnia+Glaze:wght@100..700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1> Manual de Comandos</h1>
+    </header>
+
+    <main>
+        <section>
+            <div>
+                <h1>Comandos DDL</h1>
+            </div>
+        <section>
+            <div>
+                <article>
+                    <h2>Use Database</h2>
+                    <p>O comando USE Database em SQL seleciona um banco de dados específico de uma lista de bancos de dados disponíveis no sistema para ser o padrão na sessão atual.
+                    </p>
+                </article>
+            </div>
+            <div>
+                <img src="img/use.png">
+            </div>
+                <p>O banco de dados ativo da sessão passa a ser Escola.</p>
+        </section>
+
+        <section >
+            <div>
+                <article>
+                    <h2>Create Database</h2>
+                    <p>A instrução Create Database é uma instrução DDL (Linguagem de Definição de Dados) usada para criar um novo banco de dados no SQL.
+                    </p>
+                </article>
+            </div>
+            <div>
+                <img src="img/create-database.png">
+            </div>
+            <p>Um banco de dados chamado Escola é criado.</p>
+        </section>
+        <section >
+            <div>
+                <article>
+                    <h2>Create Table</h2>
+                    <p>A instrução Create Table é utilizada para <b>criar uma nova tabela em um determinado banco de dados</b>.
+                    </p>
+                </article>
+                <div>
+                    <img src="img/create-table.png">
+                </div>
+            <p>Nesse exemplo, a tabela Alunos foi criada com três colunas: <b>id, nome e idade.</b></p>    
+            </div>
+        </section>
+        <section>
+            <div>
+                <article>
+                    <h2>Alter Table</h2>
+                    <p> O comando Alter Table é usada para <b>modificar a estrutura de uma tabela existente</b> num banco de dados, 
+                        permitindo adicionar<b>(Add column)</b>, ou eliminar colunas <b>(Drop Column)</b>, e mais operações.
+                    </p>
+                </article>
+                <div>
+                    <img src="img/alter.png">
+                </div>
+            <p>Nesse exemplo, uma nova coluna chamada <b>email</b> foi adicionada à tabela Alunos.</p>
+            </div>
+        </section>
+        <section>
+            <div>
+                <article>
+                    <h2>Describe</h2>
+                    <p> É um comando que <b>descreve as colunas em uma exibição</b>(ou tabela).
+                    </p>
+                </article>
+                <div>
+                    <img src="img/describe.png">
+                </div>
+                <div>
+                    <img src="img/describe-resultado.png">
+                </div>
+            </div>
+        </section>
+    
+        <section>
+            <div>
+                <h1>Comandos DML</h1>
+            </div>
+        <section>
+            <div>
+                <article class>
+                    <h2>insert Into</h2>
+                    <p> A instrução Insert Into em SQL é usada para <b>adicionar novas linhas (registros)</b> a uma tabela já existente em um banco de dados. 
+                        Esse comando é fundamental para preencher bancos de dados com dados.
+                    </p>
+                </article>
+            </div>
+            <div>
+                <img src="img/insert into.png">
+            </div>
+            <div>
+                <img src="img/insert-resultado.png">
+            </div>
+            <p>Nesse exemplo, um registro foi adicionado na <b>tabela Alunos</b>.</p>
+        </section>
+
+        <section >
+            <div>
+                <article class="caixa-texto">
+                    <h2>Update</h2>
+                    <p>O comando Update é usado para <b>atualizar a visualização sem alterar o esquema da tabela.</b> E A palavra-chave Update será usada para <b>atualizar os valores dos atributos</b>.
+                    </p>
+                </article>
+            </div>
+            <div>
+                <img src="img/update.png">
+            </div>
+            <p>Nesse exemplo, o campo idade da aluna Maria foi atualizado para 21.</p>
+        </section>
+        <section >
+            <div>
+                <article>
+                    <h2>Delete From</h2>
+                    <p>A instrução Delete From é usada para <b>excluir registros de uma tabela existente</b>. Para filtrar os registros a serem excluídos, precisamos usar a cláusula <b>WHERE</b> junto com a instrução <b>DELETE</b>.
+                        Se você executar a instrução DELETE sem a cláusula WHERE, <b>todos os registros da tabela serão excluídos.</b>
+                    </p>
+                </article>
+                <div>
+                    <img src="img/delete.png">
+                </div>
+                <p>Com isso, o registro de Maria foi removido da tabela.</p>
+            </div>
+        </section>
+        <section>
+            <div>
+                <h1>Consultas e Relacionamentos</h1>
+            </div>
+        </section>
+        <section>
+        <div>
+            <article>
+                <h2>Select</h2>
+                <p> É um comando usado para <b>buscar dados de uma tabela de banco de dados,</b> que retorna esses dados na forma de uma tabela. Essas tabelas são chamadas de <b>conjuntos de resultados.</b>
+                </p>
+            </article>
+            <div>
+                <img src="img/select.png">
+            </div>
+            <p>
+                Retorna todos os registros da tabela <b>Alunos</b> em formato de tabela.
+            </p>
+        </section>
+
+        <section >
+            <div>
+                <article>
+                    <h2>Join</h2>
+                    <p>Uma Join é usada para combinar <b>linhas de duas ou mais tabelas,</b> com base em uma coluna relacionada entre elas. Para exemplo, vamos usar essa tabela abaixo:
+                    </p>
+                </article>
+            </div>
+            <div>
+                <img src="img/join-ex1.png">
+            </div>
+            <p>Consulta com o Join:</p>
+            <div>
+                <img src="img/consulta-join.png">
+            </div>
+            <p>E o resultado será esse:</p>
+            <div>
+                <img src="img/resultado-join.png">
+            </div>
+
+    </main>
+    
+</body>
+</html>

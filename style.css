@@ -1,0 +1,72 @@
+body {
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: flex-start; 
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+   
+}
+
+.luckiest-guy-regular {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .berkshire-swash-regular {
+    font-family: "Berkshire Swash", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+h2 {
+    font-size: 2rem; 
+    color: #b498ff;
+    text-shadow: 3px 3px 6px #000000;
+    margin-bottom: 1rem;
+    font-family:"Luckiest Guy";
+  }
+
+h1 { font-size: 4rem; 
+    color: #b498ff;
+    text-shadow: 3px 3px 6px #000000;
+    margin-bottom: 1rem;
+    font-family:"Berkshire Swash", serif;
+
+
+}
+
+p {
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    font-family: "Avantgarde", "TeX Gyre Adventor", "URW Gothic L", sans-serif;
+  }
+
+article {
+    background-color: #f9f9f9; 
+    border: 2px solid #ccc;   
+    border-radius: 12px;      
+    padding: 15px;            
+    margin: 20px 0;         
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+img {
+    border: 3px solid #e89eff;     
+    border-radius: 10px;         
+    padding: 5px;                
+    background-color: #fff;      
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2); 
+    max-width: 100%;           
+}
+
+b {
+    color: #9b82df;
+}
